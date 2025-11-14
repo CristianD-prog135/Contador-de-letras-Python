@@ -1,0 +1,10 @@
+#// Paso 1:Solicitar entrada al usuario
+print("Ingrese una palabra")
+palabra_ingresada = input()
+
+
+#// Paso 2:Contar la cantidad de letras
+cantidad_letras = len(palabra_ingresada)
+
+#// Paso 3:Mostrar el resultado
+print("La cantidad de letras en la palabra ingresada es:", cantidad_letras)
